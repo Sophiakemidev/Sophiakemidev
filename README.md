@@ -16,13 +16,14 @@ Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programa
 
 - 🎓 Estudante de **Engenharia de Software na FIAP** (2027–2030) · técnico em TI pela **UNASP-SP** (2024–2026)
 - 🏆 **1º lugar de Melhor TCC** na UNASP-SP com o **MindSpeak**, uma interface cérebro-computador
-- 🌱 Estudando agora: Spring Boot, testes com JUnit, SQL, AWS e Pandas para análise de dados
+- 🌱 Estudando agora: Spring Boot, testes com JUnit, SQL e AWS
 
 ## Projetos em destaque
 
 | Projeto | O que faz | Stack |
 |---|---|---|
 | **[Banco Digital](https://github.com/Sophiakemidev/banco-digital)** | Simula um banco: contas, extrato e transferências que nunca são executadas duas vezes, mesmo com pedidos simultâneos. Interface web e 39 testes. | Java · Spring Boot · PostgreSQL · JUnit |
+| **[Dashboard Financeiro](https://github.com/Sophiakemidev/dashboard-financeiro)** · [ver online](https://painel-financeiro-sophiaakemi.vercel.app) | Limpa extratos bagunçados, classifica transações e calcula o saldo mensal em SQL. Testes provam que o dashboard mostra os mesmos números do SQL. | Python · Pandas · SQL · Power BI |
 | **[Kanban API](https://github.com/Sophiakemidev/kanban-api)** | API de tarefas com login por JWT, arquitetura em camadas e CI no GitHub Actions. | Node.js · TypeScript · SQLite |
 | **[Visualizador de Algoritmos](https://github.com/Sophiakemidev/visualizador-algoritmos)** · [ver online](https://visualizador-algoritmos.vercel.app) | Animação passo a passo de ordenação e busca de caminhos (BFS, DFS, Dijkstra e A*). | TypeScript · Canvas · Vitest |
 | **[MindSpeak](https://github.com/Sophiakemidev/Mindspeak)** · [ver online](https://mindspeak-test.vercel.app) | TCC premiado: transforma foco mental em voz para quem não consegue falar. Liderei a equipe. | React · TypeScript · ESP32 |
@@ -44,6 +45,7 @@ Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programa
 <img src="https://img.shields.io/badge/Node.js-E0457B?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/PostgreSQL-E0457B?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/MySQL-E0457B?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Pandas-E0457B?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/JUnit-E0457B?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
 
 **Front-end**<br />
@@ -55,6 +57,7 @@ Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programa
 **Ferramentas**<br />
 <img src="https://img.shields.io/badge/Git-E0457B?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub_Actions-E0457B?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Power_BI-E0457B?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
 <img src="https://img.shields.io/badge/Figma-E0457B?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 <img src="https://img.shields.io/badge/Vercel-E0457B?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 <img src="https://img.shields.io/badge/Arduino-E0457B?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
