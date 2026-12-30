@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FBF,55:E0457B,100:C2185B&height=200&section=header&text=Sophia%20Akemi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Engenharia%20de%20Software%20%C2%B7%20Back-end&descSize=18&descAlignY=58&animation=fadeIn" alt="Sophia Akemi" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E0457B&center=true&vCenter=true&width=620&lines=Estudante+de+Engenharia+de+Software+na+FIAP;APIs+REST+com+Java+e+Spring+Boot;Banco+de+dados%2C+regras+de+neg%C3%B3cio+e+testes;Em+busca+de+est%C3%A1gio+em+tecnologia" alt="Estudante de Engenharia de Software na FIAP" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E0457B&center=true&vCenter=true&width=620&lines=Estudante+de+Engenharia+de+Software+na+FIAP;APIs+REST+com+Java+e+Spring+Boot;Banco+de+dados%2C+regras+de+neg%C3%B3cio+e+testes" alt="Estudante de Engenharia de Software na FIAP" /></a>
 
 <a href="https://sophiaakemi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-C2185B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/sophia-akemi-177208396/"><img src="https://img.shields.io/badge/LinkedIn-E0457B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM4LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
@@ -16,7 +16,6 @@ Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programa
 
 - 🎓 Estudante de **Engenharia de Software na FIAP** · técnico em TI pela **UNASP-SP** (2024–2026)
 - 🏆 **1º lugar de Melhor TCC** na UNASP-SP com o **MindSpeak**, uma interface cérebro-computador
-- 💼 Em busca de **estágio em Engenharia de Software**, com interesse no setor financeiro
 - 🌱 Estudando agora: Spring Boot, testes com JUnit, SQL, AWS e Python com Pandas
 
 ## Projetos em destaque
