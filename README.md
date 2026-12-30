@@ -14,9 +14,9 @@
 
 Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programação. Hoje construo aplicações completas, do banco de dados à interface, com foco em **back-end**: APIs REST, regras de negócio e testes automatizados.
 
-- 🎓 Estudante de **Engenharia de Software na FIAP** · técnico em TI pela **UNASP-SP** (2024–2026)
+- 🎓 Estudante de **Engenharia de Software na FIAP** (2027–2030) · técnico em TI pela **UNASP-SP** (2024–2026)
 - 🏆 **1º lugar de Melhor TCC** na UNASP-SP com o **MindSpeak**, uma interface cérebro-computador
-- 🌱 Estudando agora: Spring Boot, testes com JUnit, SQL, AWS e Python com Pandas
+- 🌱 Estudando agora: Spring Boot, testes com JUnit, SQL, AWS e Pandas para análise de dados
 
 ## Projetos em destaque
 
@@ -33,6 +33,7 @@ Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programa
 
 **Linguagens**<br />
 <img src="https://img.shields.io/badge/Java-C2185B?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Python-C2185B?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-C2185B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-C2185B?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/SQL-C2185B?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
