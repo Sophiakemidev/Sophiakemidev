@@ -12,6 +12,8 @@
 
 ## Sobre mim
 
+<img align="right" width="180" src="assets/avatar.png" alt="Avatar da Sophia Akemi: ilustração de uma jovem de cabelo preto longo e blazer preto, em fundo rosa." />
+
 Sou de São Paulo e programo desde 2022, quando comecei pela lógica de programação. Hoje construo aplicações completas, do banco de dados à interface, com foco em **back-end**: APIs REST, regras de negócio e testes automatizados.
 
 - 🎓 Estudante de **Engenharia de Software na FIAP** (2027–2030) · técnico em TI pela **UNASP-SP** (2024–2026)
